@@ -1,16 +1,80 @@
-## Hi there 👋
+# 🦾👩🏻‍💻 Luiz Amaral
 
-<!--
-**LuizAmaral19/LuizAmaral19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`Estudante de Engenharia Eletrônica`**
 
-Here are some ideas to get you started:
+Me chamo Luiz Henrique da Silva Amaral, tenho 22 anos e sou natural do Distrito Federal. Atualmente, estou cursando Engenharia Eletrônica pela Universidade de Brasília (UnB). Tenho interesse em softwares embarcados, microcontroladores, eletrônica e robótica. Faço parte da Titans Robotics Team, equipe de robótica móvel da UnB - Campus Gama, onde ajudo a desenvolver o Controle do SSL-EL (Small Size League - Entry Level), robô de futebol autônomo omnidirecional. Também faço parte de um projeto de extensão junto com a Faculdade de Educação Física (FEF - UnB), o InovaMotion, no qual sou responsável pelo desenvolvimento de software embarcado em ESP32 e montagem do hardware.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🤖 Linguagens e Tecnologias 
+
+<img 
+    align="left" 
+    alt="C" 
+    title="C"
+    width="35px" 
+    style="padding-right: 10px;" 
+    src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png" 
+/>
+
+
+<img 
+    align="left" 
+    alt="C++" 
+    title="C++"
+    width="40px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" 
+/>
+
+<img 
+    align="left" 
+    alt="Arduino" 
+    title="Arduino"
+    width="40px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" 
+/>
+
+<img 
+    align="left" 
+    alt="Raspberry Pi" 
+    title="Raspberry Pi"
+    width="40px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg" 
+/>
+
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="40px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Python" 
+    title="Python"
+    width="40px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
+
+<img 
+    align="left" 
+    alt="VS Code" 
+    title="Visual Studio Code"
+    width="40px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" 
+/>
+
+<br/>
+<br/>
+
+---
+
+### 📊 Estatísticas
+
