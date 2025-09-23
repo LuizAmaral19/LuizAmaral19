@@ -28,15 +28,25 @@ Me chamo Luiz Henrique da Silva Amaral, tenho 22 anos e sou natural do Distrito 
 
 ### 📊 Estatísticas
       
-<div align="center">
-  <img height=180 align="center" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api/?username=LuizAmaral19&show_icons=true&count_private=true&rank_icon=github&theme=prussian&font=Iosevka"/>
-  <img height=180 align="center" alt="Top Language" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizAmaral19&layout=compact&font=Iosevka&langs_count=16&theme=prussian"/>
-  <br>
-  <br>
-  <img align="center" alt="Top Language" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LuizAmaral19&theme=prussian"/>
+<table style="width:100%">
+  <tr>
+    <td align="center">
+      <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api/?username=LuizAmaral19&show_icons=true&count_private=true&rank_icon=github&theme=prussian&font=Iosevka"/>
+    </td>
+    <td align="center">
+      <img alt="Top Language" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizAmaral19&layout=compact&font=Iosevka&langs_count=16&theme=prussian"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img alt="Top Language" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LuizAmaral19&theme=prussian"/>
+      <br>
+      <br>
+  </tr>
+</table>
 
   [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=LuizAmaral19&theme=prussian)](https://git.io/streak-stats)
-</div>
+
 
 ---
 
