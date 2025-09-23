@@ -33,9 +33,9 @@ Me chamo Luiz Henrique da Silva Amaral, tenho 22 anos e sou natural do Distrito 
     title="Arduino"
     width="40px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original-wordmark.svg" 
 />
-
+          
 <img 
     align="left" 
     alt="Raspberry Pi" 
@@ -77,4 +77,22 @@ Me chamo Luiz Henrique da Silva Amaral, tenho 22 anos e sou natural do Distrito 
 ---
 
 ### 📊 Estatísticas
+
+<p>
+  <img 
+    align="left" 
+    alt="GitHub Stats" 
+    height="200" 
+    style="padding-right: 10px;" 
+    src="https://github-readme-stats.vercel.app/api?username=LuizAmaral19&show_icons=true&theme=dracula&include_all_commits=true&locale=pt-br" 
+  />
+
+<img 
+      align="left" 
+      alt="GitHub Stats" 
+      height="200" 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizAmaral19&theme=dracula&layout=compact&custom_title=Tecnologias&langs_count=9" 
+  />
+
+</p>
 
