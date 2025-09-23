@@ -45,9 +45,6 @@ Me chamo Luiz Henrique da Silva Amaral, tenho 22 anos e sou natural do Distrito 
   </tr>
 </table>
 
-  [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=LuizAmaral19&theme=prussian)](https://git.io/streak-stats)
-
-
 ---
 
 ### 🤖 Linguagens e Tecnologias 
